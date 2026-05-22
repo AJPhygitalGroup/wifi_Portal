@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  --color-gold: #D4A437;
+  --color-gold-deep: #8B6A1C;
+  --color-pink: #D78A9A;
+  --color-bg: #0A0A0A;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  color: #1a1a1a;
+}
+
+.bg-mesh {
+  background-color: #0A0A0A;
+  background-image:
+    radial-gradient(at 20% 15%, rgba(212, 164, 55, 0.22) 0px, transparent 55%),
+    radial-gradient(at 80% 10%, rgba(215, 138, 154, 0.14) 0px, transparent 50%),
+    radial-gradient(at 50% 85%, rgba(212, 164, 55, 0.18) 0px, transparent 55%),
+    radial-gradient(at 15% 80%, rgba(139, 106, 28, 0.15) 0px, transparent 50%);
+}
+
+.wifi-pattern {
+  background-image: radial-gradient(circle, rgba(212, 164, 55, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.btn-oauth {
+  @apply flex items-center justify-center gap-3 w-full px-6 py-4 rounded-2xl
+         font-semibold text-base transition-all duration-200
+         shadow-sm hover:shadow-md active:scale-[0.98];
+}
+
+.card-glass {
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+.logo-band {
+  background:
+    linear-gradient(180deg, #000000 0%, #0A0A0A 100%);
+  position: relative;
+}
+
+.logo-band::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, #D4A437 50%, transparent 100%);
+}
+
+@keyframes gradient-shift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient-shift 8s ease infinite;
+}
